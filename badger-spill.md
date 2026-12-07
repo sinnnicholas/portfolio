@@ -1,13 +1,23 @@
-# Badger SPILL — case study
+# Badger SPILL — the whole service runs on it
 
-**What it is.** The operating platform for Badger SPILL, a confidential
-written peer-support service at UW–Madison: students write in, trained student
-supporters reply in writing.
-**Live:** [badgerspill.org](https://badgerspill.org).
-**Code:** private, because the service is confidential.
-**My role.** Product owner, designer, and director of the build: I specified
-the system, set the rules it had to meet, reviewed the work, and decided what
-shipped.
+**Outcome.** Badger SPILL's supporters and coordinators run the service's
+intake, screening, assignments, drafting, review, and delivery on this
+platform, live in production at [badgerspill.org](https://badgerspill.org).
+It is a full operating system for the service — not a website with a form
+attached.
+
+![Badger SPILL's public homepage: "Need to vent? Spill it to a fellow Badger"](assets/shot-spill.svg)
+
+*SPILL's public homepage. The service is confidential, so only its public
+face is ever shown — no case, member, or queue content appears in this
+portfolio.*
+
+| | |
+| --- | --- |
+| **Live** | [badgerspill.org](https://badgerspill.org) |
+| **Code** | Private — the service is confidential |
+| **My role** | Product owner, designer, and director of the build: I specified the system, set the rules it had to meet, reviewed the work, and decided what shipped |
+| **On record** | 97 database migrations behind the current release; a full automated check suite on every set of changes; separate audits of live behaviour, confidentiality, accessibility, and live records, all in December 2026 |
 
 ## The problem
 
@@ -60,6 +70,14 @@ can quote the reference, and the exact event can be found.
 Retention was reviewed and settled at indefinite for this platform. The honest
 gap is in the write-up below.
 
+## What the checks caught
+
+The operations health page had been returning an error since late November
+2026 because it read a database table that does not exist in production. The
+live-records audit found the cause, the page was fixed, and the fix shipped in
+the next set. The page had looked fine in every test environment; only
+checking the live system against its own database told the truth.
+
 ## How it was verified
 
 No change ships on its own. Each set of changes passes an automated check
@@ -68,19 +86,6 @@ a set that has already passed, not a first test. The platform has also been
 through separate audits of its live behaviour, its confidentiality controls,
 its accessibility (checked with axe-core against the rendered pages, at
 desktop and phone widths), and its live records.
-
-One failure those audits caught: the operations health page had been
-returning an error since late November 2026 because it read a database table
-that does not exist in production. The audit found the cause, the page was
-fixed, and the fix shipped in the next set.
-
-## Outcome
-
-The platform is live in production at badgerspill.org, and the service's
-supporters and coordinators run intake, queues, assignments, and responses on
-it. It is a full operating system for the service — intake, screening,
-assignment, drafting, review, delivery, role permissions, records requests,
-and settings — not a website with a form attached.
 
 ## What I would do differently
 

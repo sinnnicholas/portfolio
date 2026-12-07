@@ -1,12 +1,23 @@
-# Badger Supports Public — case study
+# Badger Supports Public — the public site, with public code
 
-**What it is.** The public website for Badger Supports, a student-run
-peer-support organisation at UW–Madison.
-**Live:** [public.badgersupports.org](https://public.badgersupports.org).
-**Code:** public — [Badger-Gather/badgersupports](https://github.com/Badger-Gather/badgersupports).
-**My role.** Product owner, designer, and director of the build: I specified
-the system, set the rules it had to meet, reviewed the work, and decided what
-shipped.
+**Outcome.** The site is live at
+[public.badgersupports.org](https://public.badgersupports.org) and is the
+organisation's public face, including its Mental Health Hub pages, its forms,
+and its records page. Its December 2026 publish passed 777 tests, including
+312 accessibility and live-form checks — and because the code is public, every
+claim on this page can be checked against the repository.
+
+![The Badger Supports public website homepage](assets/shot-public.svg)
+
+*The Public homepage — peer support groups, workshops, and craft nights, in
+the organisation's own photography.*
+
+| | |
+| --- | --- |
+| **Live** | [public.badgersupports.org](https://public.badgersupports.org) |
+| **Code** | Public — [Badger-Gather/badgersupports](https://github.com/Badger-Gather/badgersupports) |
+| **My role** | Product owner, designer, and director of the build: I specified the system, set the rules it had to meet, reviewed the work, and decided what shipped |
+| **On record** | December 2026 publish: 777 tests passing, including 312 accessibility and live-form checks; full check suites and commit history public in the repository |
 
 ## The problem
 
@@ -25,6 +36,12 @@ flowchart LR
 
 ## What I decided
 
+**Publishing is a rehearsal, then a confirmation.** Before a publish file is
+used, the whole publish runs once in a clean copy of the site — fresh install,
+real build, a test deploy that does not go live. The real run then repeats a
+run that already worked. Check failures are reported in full; they do not
+silently stop the publish, and a failed deploy still stops it.
+
 **Everything sits in a container.** Every section of every page sits inside a
 panel with a real, visible boundary. Changing a background colour does not
 count as a container; a reader should be able to see where one section ends
@@ -35,34 +52,23 @@ one exception is directions photography, where several pages show the way to
 the same place. Where a duplicate had to be replaced, a recent photo from the
 organisation's library took its place.
 
-**Publishing is a rehearsal, then a confirmation.** Before a publish file is
-used, the whole publish runs once in a clean copy of the site — fresh install,
-real build, a test deploy that does not go live. The real run then repeats a
-run that already worked. Check failures are reported in full; they do not
-silently stop the publish, and a failed deploy still stops it.
-
 **Records requests get a public page.** The site carries a records page so a
 request has a stated route instead of an email address and a hope.
+
+## What the checks caught — in the checks
+
+The workshop-form check used fixed dates in early November 2026. Once those
+dates had passed, the check reported the form broken while the form was
+applying its stated rule (a workshop date at least 14 days ahead) correctly.
+The check was fixed to count from the day it runs. A check that can fail for
+the wrong reason teaches people to ignore it; fixing the check mattered more
+than passing it.
 
 ## How it was verified
 
 This is the one project where a reader can check the verification directly:
 the code, the commit history, and the check suites are public in the
-repository linked above. The December 2026 publish passed 777 tests,
-including 312 accessibility and live-form checks.
-
-One failure the checks caught — in the checks themselves: the workshop-form
-check used fixed dates in early November 2026. Once those dates had passed,
-the check reported the form broken while the form was applying its stated
-rule (a workshop date at least 14 days ahead) correctly. The check was fixed
-to count from the day it runs. A check that can fail for the wrong reason
-teaches people to ignore it; fixing the check mattered more than passing it.
-
-## Outcome
-
-The site is live at public.badgersupports.org and is the organisation's
-public face, including its Mental Health Hub pages, its forms, and its
-records page.
+repository linked above.
 
 ## What I would do differently
 

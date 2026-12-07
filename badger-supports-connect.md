@@ -1,12 +1,21 @@
-# Badger Supports Connect — case study
+# Badger Supports Connect — a members' intranet that outlives its builders
 
-**What it is.** The members-only intranet for Badger Supports, a student-run
-peer-support organisation at UW–Madison.
-**Live:** [home.badgersupports.org](https://home.badgersupports.org).
-**Code:** private, because it is a members-only system.
-**My role.** Product owner, designer, and director of the build: I specified
-the system, set the rules it had to meet, reviewed the work, and decided what
-shipped.
+**Outcome.** Connect is live and in daily use by the organisation's members.
+Its records page — where members can request their records and one
+accountable handler answers — went live in December 2026, on a release that
+ran 124 check steps with 13,557 assertions passing.
+
+![Badger Supports Connect's public sign-in page](assets/shot-connect.svg)
+
+*Connect's sign-in page — the only part of a members-only system a visitor
+sees. No member details appear in this portfolio.*
+
+| | |
+| --- | --- |
+| **Live** | [home.badgersupports.org](https://home.badgersupports.org) |
+| **Code** | Private — a members-only system |
+| **My role** | Product owner, designer, and director of the build: I specified the system, set the rules it had to meet, reviewed the work, and decided what shipped |
+| **On record** | December 2026 records release: 124 check steps, 13,557 assertions passing; accessibility and confidentiality audits with findings fixed in later sets |
 
 ## The problem
 
@@ -47,26 +56,21 @@ a decision rather than left as a default.
 be changed through the site's own text editor, so a wording fix never waits on
 a code change or a developer.
 
+## What the checks caught
+
+If one of the app's files stumbled during the first load after sign-in, the
+retry could draw the page's header and footer twice, leaving stacked empty
+bands above the real page. The fault was reproduced, traced to the retry
+re-running files that had already loaded, and fixed so a retry asks only for
+the file that failed — and the fix was proven against the same stumble that
+caused it, including the case where the member still has to land inside.
+
 ## How it was verified
 
 Changes are checked by the intranet's own suite before they are published;
 the December 2026 records release ran 124 check steps with over 13,000
 assertions passing. The site has also been through accessibility and
 confidentiality audits, with the findings fixed in later sets.
-
-One failure the checks caught: if one of the app's files stumbled during the
-first load after sign-in, the retry could draw the page's header and footer
-twice, leaving stacked empty bands above the real page. The fault was
-reproduced, traced to the retry re-running files that had already loaded, and
-fixed so a retry asks only for the file that failed — and the fix was proven
-against the same stumble that caused it, including the case where the member
-still has to land inside.
-
-## Outcome
-
-Connect is live and in daily use by the organisation's members. Its records
-page — where members can request their records and one accountable handler
-answers — went live in December 2026.
 
 ## What I would do differently
 
