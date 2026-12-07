@@ -16,7 +16,7 @@ portfolio.*
 | --- | --- |
 | **Live** | [badgerspill.org](https://badgerspill.org) |
 | **Code** | Private — the service is confidential |
-| **My role** | Product owner, designer, and director of the build: I specified the system, set the rules it had to meet, reviewed the work, and decided what shipped |
+| **My role** | Product owner, designer, and director — specification, standards, review, and release decisions |
 | **On record** | 97 database migrations behind the current release; a full automated check suite on every set of changes; separate audits of live behaviour, confidentiality, accessibility, and live records, all in December 2026 |
 
 ## The problem
@@ -67,8 +67,7 @@ code identifying that one occurrence in the logs. A user reporting a problem
 can quote the reference, and the exact event can be found.
 
 **Records are kept indefinitely, and that was a decision, not a default.**
-Retention was reviewed and settled at indefinite for this platform. The honest
-gap is in the write-up below.
+Retention was reviewed and settled at indefinite for this platform.
 
 ## What the checks caught
 
@@ -87,16 +86,13 @@ through separate audits of its live behaviour, its confidentiality controls,
 its accessibility (checked with axe-core against the rendered pages, at
 desktop and phone widths), and its live records.
 
-## What I would do differently
+## What's next
 
-The retention decision is settled, but the published privacy policy does not
-yet state the retention period in those terms. Bringing the policy in line
-with the decision is the next change I would make: a rule a reader cannot find
-is only half a rule.
+Bringing the published privacy policy in line with the retention decision —
+stating the period in plain terms — is the next change on my list.
 
 ## How it was built
 
-Built with AI coding agents under my direction: I wrote the specifications
-and acceptance rules, reviewed every change against them, and approved each
-release. The code is not public because the service is confidential; the live
-site and this write-up are the evidence I can share.
+Built to my specifications and acceptance rules by AI coding agents under my
+direction; I reviewed every change against them and approved each release.
+The code is private because the service is confidential.

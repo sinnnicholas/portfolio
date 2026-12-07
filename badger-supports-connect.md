@@ -14,7 +14,7 @@ sees. No member details appear in this portfolio.*
 | --- | --- |
 | **Live** | [home.badgersupports.org](https://home.badgersupports.org) |
 | **Code** | Private — a members-only system |
-| **My role** | Product owner, designer, and director of the build: I specified the system, set the rules it had to meet, reviewed the work, and decided what shipped |
+| **My role** | Product owner, designer, and director — specification, standards, review, and release decisions |
 | **On record** | December 2026 records release: 124 check steps, 13,557 assertions passing; accessibility and confidentiality audits with findings fixed in later sets |
 
 ## The problem
@@ -72,16 +72,14 @@ the December 2026 records release ran 124 check steps with over 13,000
 assertions passing. The site has also been through accessibility and
 confidentiality audits, with the findings fixed in later sets.
 
-## What I would do differently
+## What's next
 
-A file that hangs — neither loading nor failing — can still stall the
-sign-in hand-over; reloading the page recovers it. The next change I would
-make is a load timeout that feeds the existing retry, so that case recovers
-on its own.
+A load timeout that feeds the existing retry, so a file that hangs — neither
+loading nor failing — recovers on its own instead of stalling the sign-in
+hand-over until the page is reloaded.
 
 ## How it was built
 
-Built with AI coding agents under my direction: I wrote the specifications
-and acceptance rules, reviewed every change against them, and approved each
-release. The code is not public because it is a members-only system; the live
-sign-in screen and this write-up are the evidence I can share.
+Built to my specifications and acceptance rules by AI coding agents under my
+direction; I reviewed every change against them and approved each release.
+The code is private because it is a members-only system.

@@ -16,7 +16,7 @@ the organisation's own photography.*
 | --- | --- |
 | **Live** | [public.badgersupports.org](https://public.badgersupports.org) |
 | **Code** | Public — [Badger-Gather/badgersupports](https://github.com/Badger-Gather/badgersupports) |
-| **My role** | Product owner, designer, and director of the build: I specified the system, set the rules it had to meet, reviewed the work, and decided what shipped |
+| **My role** | Product owner, designer, and director — specification, standards, review, and release decisions |
 | **On record** | December 2026 publish: 777 tests passing, including 312 accessibility and live-form checks; full check suites and commit history public in the repository |
 
 ## The problem
@@ -70,17 +70,16 @@ This is the one project where a reader can check the verification directly:
 the code, the commit history, and the check suites are public in the
 repository linked above.
 
-## What I would do differently
+## What's next
 
-The address most people would guess, www.badgersupports.org, still serves the
-organisation's older Google Sites site. Moving it to the new site is deferred
-deliberately, with no date set — the new site is complete, but the address
-change is a separate decision I would sequence more deliberately, with the
-redirects and references checked first.
+The address most people would guess, www.badgersupports.org, still serves
+the organisation's older Google Sites site. Moving it to the new site is a
+separate decision, to be sequenced with its redirects and references checked
+first.
 
 ## How it was built
 
-Built with AI coding agents under my direction: I wrote the specifications
-and acceptance rules, reviewed every change against them, and approved each
-release. The code is public, so on this project the claims above can be
-checked against the repository itself.
+Built to my specifications and acceptance rules by AI coding agents under my
+direction; I reviewed every change against them and approved each release.
+The code is public, so the claims above can be checked against the repository
+itself.

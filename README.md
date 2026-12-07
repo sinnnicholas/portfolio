@@ -2,16 +2,11 @@
 
 I design and direct the building of web systems for Badger Supports, a
 student-run peer-support organisation at UW–Madison — specifying what gets
-built, setting the privacy, accessibility, and records rules it has to meet,
-and reviewing every change before it ships. The code is written by AI coding
-agents under my direction; the decisions, the standards, and the
-accountability are mine.
+built, setting the privacy, accessibility, and records standards it has to
+meet, and reviewing every release before it ships.
 
 This repository holds the case studies: for each system, the problem, the
-decisions that shaped it, how the work was verified, and what I would do
-differently. Two of the three codebases are private. These write-ups, and the
-live sites, are the substitute — the decisions are the part that can be
-examined, and they are the part I am responsible for.
+decisions that shaped it, and how the work was verified.
 
 One-page version: [sinnnicholas.github.io](https://sinnnicholas.github.io) ·
 Profile: [github.com/sinnnicholas](https://github.com/sinnnicholas)
@@ -71,14 +66,6 @@ build**: AI coding agents write the code against the specification; I decide
 the trade-offs. **Review every change** against the specification before it is
 accepted. **Verify** with automated check suites, audits, and rehearsals.
 **Release** only what the evidence supports.
-
-## Also
-
-- Chair, 31st Session Student Activity Center Governing Board, UW–Madison
-- Benefits Policy Analyst (LTE), Wisconsin Department of Employee Trust Funds
-- Board Alumni Advisor, Badger Supports (formerly its Executive Director)
-- UW–Madison, Political Science (B.A. with Honors, May 2026), Certificate in
-  Public Policy · I plan to start law school in fall 2027
 
 ## Contact
 
